@@ -1,0 +1,6 @@
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 16001
+## Title: Only Combat Bars
+## Notes: EllesmereUI friendly player nameplates only show the health bar while that player is in combat.
+## Version: 0.1.0
+
+OnlyCombatBars.lua
